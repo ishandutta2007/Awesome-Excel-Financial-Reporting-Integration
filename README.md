@@ -41,6 +41,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
 - [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
 - [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 - [🤝 How to Contribute](#-how-to-contribute)
 - [⚖️ Disclaimer](#️-disclaimer)
 
@@ -159,6 +160,17 @@ The global **FP&A software** market is valued at roughly **$4.3B–$4.8B** (grow
 ## 🤝 How to Contribute
 
 Contributions are welcome! Open a Pull Request to add or update SaaS platforms or open-source repositories. Please keep descriptions factual, include official links, and maintain the sorting order.
+
+
+
+## 💖 Support
+
+Thank you for exploring **Awesome Excel Financial Reporting Integration**! 🙏 If you find this curated list helpful for your finance, FP&A, or BI workflows, please consider:
+
+- ⭐ **Starring** the repository
+- 🍴 **Forking** it for your own reference or contributions
+- 📢 **Sharing** it with your finance, accounting, and data engineering colleagues
+- ☕ [**Buying me a coffee / Sponsoring on GitHub**](https://github.com/sponsors/ishandutta2007) to support ongoing curation and updates!
 
 
 
