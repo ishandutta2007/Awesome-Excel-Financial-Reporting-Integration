@@ -30,6 +30,8 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## Table of Contents
 
+- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
 - [Open-Source GitHub Projects](#open-source-github-projects)
@@ -40,67 +42,26 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global **FP&A software** market is valued at roughly **$4.3B–$4.8B** (growing at ~10%–10.5% CAGR), while the broader **financial reporting, close management, and accounting software** market exceeds **$15B–$16B** (~9%–11% CAGR). The sector is **moderately fragmented**: the SMB and mid-market segments are highly fragmented with many specialized Excel-native and cloud-native challengers, whereas the large enterprise tier is more concentrated around legacy ERP/EPM suites and major unified platforms.
+
+
+
 ## SaaS/Hosted Platforms
 
-
-
-- **[Jet Reports (by insightsoftware - Xero, Dynamics & ERP Integration)](https://insightsoftware.com)**  
-
-  Real-time Excel financial and operational reporting add-in connecting Microsoft Dynamics, Xero, and ERPs directly to Excel cells with drag-and-drop GL formulas, drill-down auditing, and scheduled distribution.
-
-
-
-- **[Velixo](https://velixo.com)**  
-
-  Award-winning Excel-based reporting, budgeting, and financial planning add-in built for Acumatica, Sage Intacct, MYOB, and Cegid with 70+ live General Ledger Excel functions and bi-directional budget writeback.
-
-
-
-- **[Spreadsheet Server (by insightsoftware)](https://insightsoftware.com)**  
-
-  Enterprise Excel financial reporting integration connecting 140+ ERPs (SAP, Oracle, JD Edwards, NetSuite, Sage) directly into live Excel formulas with instant transaction-level drill-down.
-
-
-
-- **[Solution 7 (by Zone & Co)](https://zoneandco.com)**  
-
-  High-speed Excel financial reporting and planning connector engineered for Oracle NetSuite featuring live saved-search formulas, multi-subsidiary consolidation, and budget writeback.
-
-
-
-- **[Microsoft Power BI (Analyze in Excel & Live Semantic Models)](https://microsoft.com)**  
-
-  Enterprise Business Intelligence suite offering live PivotTable and `CUBEVALUE` Excel connectivity over governed Power BI semantic models, DAX measures, and ERP dataflows.
-
-
-
-- **[Fathom](https://fathomhq.com)**  
-
-  Financial analysis, management reporting, cash-flow forecasting, and multi-entity consolidation platform integrating natively with Xero, QuickBooks, MYOB, and Excel spreadsheets.
-
-
-
-- **[Spotlight Reporting](https://spotlightreporting.com)**  
-
-  Cloud financial reporting, multi-entity consolidation, and three-way forecasting suite built for CFOs and accounting practices using Xero, QuickBooks, Sage, and Excel imports.
-
-
-
-- **[Syft Analytics (by Xero)](https://syftanalytics.com)**  
-
-  Interactive financial reporting, multi-currency consolidation, and Excel live-sync platform transforming Xero, QuickBooks, and Sage ledger data into audit-ready packs and forecasts.
-
-
-
-- **[Datarails](https://datarails.com)**  
-
-  Excel-native FP&A platform allowing finance teams to keep their existing Excel financial models while automating ERP/CRM data consolidation, version control, and executive dashboards.
-
-
-
-- **[Cube Cloud](https://cube.dev)**  
-
-  Universal semantic layer and FP&A data hub featuring a native Excel add-in (`Cube for Excel`) that syncs governed warehouse metrics and dimensional rollups bi-directionally with spreadsheets.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Power BI](https://microsoft.com)** | Enterprise BI suite offering live PivotTable and `CUBEVALUE` Excel connectivity over governed Power BI semantic models, DAX measures, and ERP dataflows. | **$14/user/month** (Power BI Pro); $24/user/month (PPU) | **Free forever** for personal use ("My Workspace"): **1 GB max dataset**, **8 scheduled refreshes/day**, no direct report sharing (unless on Fabric F64+ capacity). | **~$3T+ Market Cap** (~$245B+ annual revenue) |
+| **[Syft Analytics (by Xero)](https://syftanalytics.com)** | Interactive financial reporting, multi-currency consolidation, and Excel live-sync platform transforming Xero, QuickBooks, and Sage ledger data into audit-ready packs. | **$23–$25/month** (Standard/Essential); $47/mo (Plus); $95/mo (Advanced) | **14-day free trial** (full reporting & consolidation) + **limited free basic tier** for high-level financial health scorecards. | **~$9B–$13.5B Market Cap** (Xero FY26 revenue ~$1.6B USD) |
+| **[Jet Reports (by insightsoftware)](https://insightsoftware.com)** | Real-time Excel financial and operational reporting add-in connecting Microsoft Dynamics, Xero, and ERPs directly to Excel cells with drag-and-drop GL formulas and drill-down auditing. | **Quote-based** (typically **thousands of $/year** for base ERP connector + Designer/Viewer seats) | **No self-serve free trial or free tier** (requires live ERP backend); evaluated via **custom live demo / guided PoC**. | **~$4B Valuation** (est. $450M–$600M+ annual revenue) |
+| **[Spreadsheet Server (by insightsoftware)](https://insightsoftware.com)** | Enterprise Excel financial reporting integration connecting 140+ ERPs (SAP, Oracle, JD Edwards, NetSuite, Sage) directly into live Excel formulas with transaction-level drill-down. | **Quote-based** (typically **thousands of $/year** for base ERP connector + Designer/Viewer seats) | **No self-serve free trial or free tier** (requires complex ERP database setup); evaluated via **custom live demo / guided PoC**. | **~$4B Valuation** (est. $450M–$600M+ annual revenue) |
+| **[Datarails](https://datarails.com)** | Excel-native FP&A platform allowing finance teams to keep existing Excel models while automating ERP/CRM data consolidation, version control, and executive dashboards. | **~$24,000/year** starting (ranges $24K–$150K+/year by power-user seats & integrations, plus implementation fee) | **No self-serve free trial or free tier**; evaluated via **custom demo / scoped PoC**. | **~$550M Valuation** ($175M total funding) |
+| **[Cube Cloud](https://cube.dev)** | Universal semantic layer and FP&A data hub featuring a native Excel add-in (`Cube for Excel`) that syncs governed warehouse metrics bi-directionally with spreadsheets. | **$40/developer/month** + ~$0.10/CCU (**$99/month minimum**); Premium $80/dev/mo ($10K/yr min) | **Free forever tier ($0/mo)** for non-production/testing: capped at **up to 2 single-instance dev deployments**, restricted daily queries/workbooks, and capped monthly AI tokens. | **$100M–$250M Est. Valuation** ($48M–$49M total funding) |
+| **[Solution 7 (by Zone & Co)](https://zoneandco.com)** | High-speed Excel financial reporting and planning connector engineered for Oracle NetSuite featuring live saved-search formulas, multi-subsidiary consolidation, and budget writeback. | **~$10,000–$13,000/year** (~5 users; median mid-market ACV ~$22,800/yr for ~10 users, plus NetSuite SuiteAnalytics Connect) | **No self-serve free trial or free tier**; evaluated via **custom live demo, interactive product tour, or sales-led PoC**. | **$22M–$35M Est. Revenue** ($76M growth equity raised) |
+| **[Fathom](https://fathomhq.com)** | Financial analysis, management reporting, cash-flow forecasting, and multi-entity consolidation platform integrating natively with Xero, QuickBooks, MYOB, and Excel. | **$59/month** (Pro Starter, 1 company, unlimited users); $67/mo (Portfolio, 100 companies) | **14-day free trial** (no credit card required; full access to reporting, 3-way forecasting & consolidations). | **Private Scale-up** (100,000+ businesses served) |
+| **[Spotlight Reporting](https://spotlightreporting.com)** | Cloud financial reporting, multi-entity consolidation, and three-way forecasting suite built for CFOs and accounting practices using Xero, QuickBooks, Sage, and Excel imports. | **~$75/month** (Starter, 1 organization); ~$329–$349/mo (Advisor Starter, up to 10 orgs) | **14-day free trial** (no credit card required; full access to Reporting, Forecasting & Dashboards). | **Private Scale-up** (100,000+ businesses globally) |
+| **[Velixo](https://velixo.com)** | Excel-based reporting, budgeting, and financial planning add-in built for Acumatica, Sage Intacct, MYOB, and Cegid with 70+ live GL Excel functions and bi-directional budget writeback. | **Quote-based annual subscription** (scaled by Cloud ERP and user count) | **No standard self-serve free trial or free tier** (limited previews for specific extensions like Velixo NX/AI); evaluated via **1:1 guided demo**. | **Private (Series A)** (backed by Elephant VC; undisclosed ARR) |
 
 
 
