@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320" role="img" aria-label="Awesome Excel Financial Reporting Integration Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#06281E"/>
+    </linearGradient>
+
+    <radialGradient id="orbEmerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbIndigo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#34D399" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1" opacity="0.6"/>
+    </pattern>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Dynamic Animated Background Orbs -->
+  <circle cx="220" cy="90" r="180" fill="url(#orbEmerald)">
+    <animate attributeName="cx" values="220;280;220" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="90;120;90" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="230" r="200" fill="url(#orbIndigo)">
+    <animate attributeName="cx" values="980;920;980" dur="14s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="230;190;230" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Dynamic Data-Flow Lines (Background) -->
+  <path d="M 0 68 Q 300 40, 600 68 T 1200 68" fill="none" stroke="url(#lineGrad)" stroke-width="1.5" opacity="0.55">
+    <animate attributeName="d" values="M 0 68 Q 300 40, 600 68 T 1200 68;M 0 68 Q 300 92, 600 68 T 1200 68;M 0 68 Q 300 40, 600 68 T 1200 68" dur="8s" repeatCount="indefinite"/>
+  </path>
+  <path d="M 0 258 Q 350 282, 700 258 T 1200 258" fill="none" stroke="url(#lineGrad)" stroke-width="1.5" opacity="0.45">
+    <animate attributeName="d" values="M 0 258 Q 350 282, 700 258 T 1200 258;M 0 258 Q 350 236, 700 258 T 1200 258;M 0 258 Q 350 282, 700 258 T 1200 258" dur="9s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Foreground Title & Subtitle (Protected, High-Contrast) -->
+  <g id="foreground-text">
+    <rect x="440" y="34" width="320" height="28" rx="14" fill="#0F172A" stroke="#10B981" stroke-width="1" opacity="0.9"/>
+    <circle cx="460" cy="48" r="4" fill="#10B981">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="608" y="53" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#A7F3D0" text-anchor="middle" letter-spacing="1.2">
+      CURATED FINTECH &amp; FP&amp;A ECOSYSTEM
+    </text>
+
+    <text x="600" y="132" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="38" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="-0.5">
+      Awesome Excel Financial
+    </text>
+    <text x="600" y="178" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="38" font-weight="800" fill="#34D399" text-anchor="middle" letter-spacing="-0.5">
+      Reporting Integration
+    </text>
+
+    <text x="600" y="218" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="400" fill="#CBD5E1" text-anchor="middle">
+      Live Excel-to-ERP Add-Ins • FP&amp;A Consolidation • Semantic Metric Layers • Open-Source BI
+    </text>
+  </g>
+
+  <!-- Bottom Feature Pills (Positioned below subtitle, never overlapping) -->
+  <g font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0" text-anchor="middle">
+    <rect x="210" y="250" width="140" height="30" rx="15" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <text x="280" y="269">=GLBALANCE()</text>
+
+    <rect x="370" y="250" width="150" height="30" rx="15" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <text x="445" y="269">ERP Live Sync</text>
+
+    <rect x="540" y="250" width="140" height="30" rx="15" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <text x="610" y="269">Multi-Entity FP&amp;A</text>
+
+    <rect x="700" y="250" width="140" height="30" rx="15" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <text x="770" y="269">Semantic Layers</text>
+
+    <rect x="860" y="250" width="130" height="30" rx="15" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <text x="925" y="269">Open-Source BI</text>
+  </g>
+</svg>
